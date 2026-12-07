@@ -1,0 +1,8 @@
+.metadata/
+target/
+bin/
+*.class
+*.log
+.env
+**/application-local.properties
+**/application-local.yml
